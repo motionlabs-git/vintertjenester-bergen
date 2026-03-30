@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#1C3A5F"/>
+
+  <!-- === SNOW PLOW TRUCK MASCOT === -->
+
+  <!-- Truck body (main bed) -->
+  <rect x="90" y="250" width="330" height="130" rx="16" fill="#2A5FA0"/>
+  <!-- Body highlight top edge -->
+  <rect x="90" y="250" width="330" height="12" rx="6" fill="#3A72BB"/>
+
+  <!-- Cab (raised section) -->
+  <rect x="170" y="160" width="210" height="110" rx="14" fill="#2A5FA0"/>
+  <!-- Cab highlight -->
+  <rect x="170" y="160" width="210" height="12" rx="6" fill="#3A72BB"/>
+
+  <!-- Windshield area -->
+  <rect x="182" y="172" width="186" height="80" rx="10" fill="#B8D9F5"/>
+  <!-- Windshield inner glare -->
+  <rect x="190" y="178" width="70" height="18" rx="5" fill="white" opacity="0.4"/>
+
+  <!-- LEFT EYE -->
+  <circle cx="222" cy="212" r="30" fill="white"/>
+  <!-- Eye shadow -->
+  <circle cx="222" cy="216" r="25" fill="#E8F4FF"/>
+  <!-- Pupil -->
+  <circle cx="226" cy="218" r="16" fill="#0D1E30"/>
+  <!-- Pupil highlight -->
+  <circle cx="220" cy="212" r="6" fill="white"/>
+  <circle cx="232" cy="222" r="3" fill="white" opacity="0.6"/>
+  <!-- Eyelid top -->
+  <path d="M193 200 Q222 185 251 200" fill="#2A5FA0"/>
+
+  <!-- RIGHT EYE -->
+  <circle cx="328" cy="212" r="30" fill="white"/>
+  <circle cx="328" cy="216" r="25" fill="#E8F4FF"/>
+  <circle cx="332" cy="218" r="16" fill="#0D1E30"/>
+  <circle cx="326" cy="212" r="6" fill="white"/>
+  <circle cx="338" cy="222" r="3" fill="white" opacity="0.6"/>
+  <path d="M299 200 Q328 185 357 200" fill="#2A5FA0"/>
+
+  <!-- Nose (headlight grille) -->
+  <rect x="230" y="270" width="90" height="22" rx="6" fill="#1C3A5F"/>
+  <!-- Grille lines -->
+  <line x1="250" y1="272" x2="250" y2="290" stroke="#2A5FA0" stroke-width="3"/>
+  <line x1="265" y1="272" x2="265" y2="290" stroke="#2A5FA0" stroke-width="3"/>
+  <line x1="280" y1="272" x2="280" y2="290" stroke="#2A5FA0" stroke-width="3"/>
+  <line x1="295" y1="272" x2="295" y2="290" stroke="#2A5FA0" stroke-width="3"/>
+
+  <!-- SMILE (bumper area) -->
+  <path d="M210 305 Q256 335 302 305" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Cheek blush dots -->
+  <circle cx="195" cy="255" r="18" fill="#A8C8F0" opacity="0.4"/>
+  <circle cx="317" cy="255" r="18" fill="#A8C8F0" opacity="0.4"/>
+
+  <!-- === PLOW BLADE === -->
+  <!-- Blade arm -->
+  <rect x="58" y="255" width="35" height="16" rx="4" fill="#1A4070"/>
+  <!-- Main plow blade -->
+  <path d="M18 220 L92 255 L92 320 L18 348 Z" fill="#D6EAF8"/>
+  <!-- Blade highlight -->
+  <path d="M18 220 L92 255 L92 265 L18 232 Z" fill="white" opacity="0.5"/>
+  <!-- Blade edge detail -->
+  <line x1="18" y1="220" x2="92" y2="255" stroke="#A8C8F0" stroke-width="3"/>
+  <line x1="18" y1="348" x2="92" y2="320" stroke="#A8C8F0" stroke-width="2"/>
+
+  <!-- === SNOW SPRAY from plow === -->
+  <circle cx="12" cy="200" r="14" fill="white" opacity="0.85"/>
+  <circle cx="30" cy="172" r="10" fill="white" opacity="0.70"/>
+  <circle cx="8"  cy="165" r="8"  fill="white" opacity="0.55"/>
+  <circle cx="22" cy="148" r="12" fill="white" opacity="0.60"/>
+  <circle cx="45" cy="140" r="8"  fill="white" opacity="0.45"/>
+  <circle cx="15" cy="130" r="6"  fill="white" opacity="0.35"/>
+  <circle cx="38" cy="118" r="7"  fill="white" opacity="0.30"/>
+
+  <!-- === WHEELS === -->
+  <!-- Left wheel -->
+  <circle cx="165" cy="375" r="52" fill="#0A1828"/>
+  <circle cx="165" cy="375" r="36" fill="#162C4A"/>
+  <circle cx="165" cy="375" r="20" fill="#0A1828"/>
+  <circle cx="165" cy="375" r="10" fill="#2A5FA0"/>
+  <!-- Wheel bolts -->
+  <circle cx="165" cy="350" r="5" fill="#1C3A5F"/>
+  <circle cx="165" cy="400" r="5" fill="#1C3A5F"/>
+  <circle cx="140" cy="375" r="5" fill="#1C3A5F"/>
+  <circle cx="190" cy="375" r="5" fill="#1C3A5F"/>
+
+  <!-- Right wheel -->
+  <circle cx="365" cy="375" r="52" fill="#0A1828"/>
+  <circle cx="365" cy="375" r="36" fill="#162C4A"/>
+  <circle cx="365" cy="375" r="20" fill="#0A1828"/>
+  <circle cx="365" cy="375" r="10" fill="#2A5FA0"/>
+  <circle cx="365" cy="350" r="5" fill="#1C3A5F"/>
+  <circle cx="365" cy="400" r="5" fill="#1C3A5F"/>
+  <circle cx="340" cy="375" r="5" fill="#1C3A5F"/>
+  <circle cx="390" cy="375" r="5" fill="#1C3A5F"/>
+
+  <!-- === SNOWFLAKE accent (top right) === -->
+  <g transform="translate(415,82) rotate(15)" opacity="0.7">
+    <line x1="0" y1="-28" x2="0" y2="28" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-28" y1="0" x2="28" y2="0" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-20" y1="-20" x2="20" y2="20" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="20" y1="-20" x2="-20" y2="20" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <!-- Branch tips -->
+    <line x1="-8" y1="-20" x2="0" y2="-28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8"  y1="-20" x2="0" y2="-28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-8" y1="20"  x2="0" y2="28"  stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8"  y1="20"  x2="0" y2="28"  stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="415" cy="82" r="5" fill="white" opacity="0.7"/>
+
+  <!-- Exhaust pipe (small detail) -->
+  <rect x="380" y="170" width="14" height="40" rx="5" fill="#1A3050"/>
+  <!-- Exhaust smoke puff -->
+  <circle cx="387" cy="158" r="10" fill="#2A5FA0" opacity="0.5"/>
+  <circle cx="394" cy="146" r="8"  fill="#2A5FA0" opacity="0.35"/>
+  <circle cx="388" cy="136" r="6"  fill="#2A5FA0" opacity="0.2"/>
+</svg>

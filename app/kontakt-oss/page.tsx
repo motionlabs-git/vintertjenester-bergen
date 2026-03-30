@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import { siteConfig } from "@/lib/data/siteConfig";
+import ContactForm from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
   title: "Kontakt oss",
@@ -36,89 +37,7 @@ export default function KontaktOssPage() {
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12">
             {/* Form */}
             <div className="lg:col-span-3">
-              <div className="bg-[#F5F0E8] border border-[#D4CFC6] rounded-xl p-8">
-                <h2 className="font-serif text-xl font-bold text-[#1A1A1A] mb-6">
-                  Send oss en melding
-                </h2>
-                <form className="space-y-5">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div>
-                      <label htmlFor="name" className="block text-sm font-medium text-[#1A1A1A] mb-1.5">
-                        Navn *
-                      </label>
-                      <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        required
-                        className="w-full bg-white border border-[#D4CFC6] rounded-lg px-4 py-2.5 text-[#1A1A1A] placeholder-[#6B6B6B]/50 focus:outline-none focus:border-[#1C3A5F] focus:ring-1 focus:ring-[#1C3A5F] transition-colors text-sm"
-                        placeholder="Ditt navn"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="phone" className="block text-sm font-medium text-[#1A1A1A] mb-1.5">
-                        Telefon
-                      </label>
-                      <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        className="w-full bg-white border border-[#D4CFC6] rounded-lg px-4 py-2.5 text-[#1A1A1A] placeholder-[#6B6B6B]/50 focus:outline-none focus:border-[#1C3A5F] focus:ring-1 focus:ring-[#1C3A5F] transition-colors text-sm"
-                        placeholder="Ditt telefonnummer"
-                      />
-                    </div>
-                  </div>
-                  <div>
-                    <label htmlFor="email" className="block text-sm font-medium text-[#1A1A1A] mb-1.5">
-                      E-post *
-                    </label>
-                    <input
-                      type="email"
-                      id="email"
-                      name="email"
-                      required
-                      className="w-full bg-white border border-[#D4CFC6] rounded-lg px-4 py-2.5 text-[#1A1A1A] placeholder-[#6B6B6B]/50 focus:outline-none focus:border-[#1C3A5F] focus:ring-1 focus:ring-[#1C3A5F] transition-colors text-sm"
-                      placeholder="din@epost.no"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="service" className="block text-sm font-medium text-[#1A1A1A] mb-1.5">
-                      Type tjeneste
-                    </label>
-                    <select
-                      id="service"
-                      name="service"
-                      className="w-full bg-white border border-[#D4CFC6] rounded-lg px-4 py-2.5 text-[#1A1A1A] focus:outline-none focus:border-[#1C3A5F] focus:ring-1 focus:ring-[#1C3A5F] transition-colors text-sm"
-                    >
-                      <option value="">Velg tjeneste...</option>
-                      <option value="snorydding">Snørydding</option>
-                      <option value="broytning">Brøyting av parkeringsplass</option>
-                      <option value="salting">Salting og strøing</option>
-                      <option value="vinteravtale">Sesongbasert vinteravtale</option>
-                      <option value="annet">Annet</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-[#1A1A1A] mb-1.5">
-                      Melding *
-                    </label>
-                    <textarea
-                      id="message"
-                      name="message"
-                      required
-                      rows={5}
-                      className="w-full bg-white border border-[#D4CFC6] rounded-lg px-4 py-2.5 text-[#1A1A1A] placeholder-[#6B6B6B]/50 focus:outline-none focus:border-[#1C3A5F] focus:ring-1 focus:ring-[#1C3A5F] transition-colors text-sm resize-none"
-                      placeholder="Beskriv ditt behov – areal, type eiendom, ønsket tjeneste..."
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    className="w-full bg-[#1C3A5F] hover:bg-[#2A4D7A] text-white font-semibold py-3 px-6 rounded-lg transition-colors text-sm"
-                  >
-                    Send melding
-                  </button>
-                </form>
-              </div>
+              <ContactForm />
             </div>
 
             {/* Sidebar */}
