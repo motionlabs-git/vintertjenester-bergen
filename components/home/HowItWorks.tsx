@@ -41,7 +41,7 @@ export default function HowItWorks() {
               {index < steps.length - 1 && (
                 <div className="hidden md:block absolute top-6 left-[calc(50%+2rem)] right-[-calc(50%-2rem)] h-px bg-[#D4CFC6]" />
               )}
-              <div className="font-serif text-5xl font-bold text-[#D6EAF8] mb-4 leading-none">
+              <div className="font-serif text-5xl font-bold text-[#1A1A1A] mb-4 leading-none">
                 {step.number}
               </div>
               <div className="w-12 h-0.5 bg-[#1C3A5F] mb-4" />

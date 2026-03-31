@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/data/siteConfig";
 import ContactForm from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Kontakt oss",
+  title: "Kontakt Vintertjenester Bergen – Ring 48 414 414",
   description:
     "Ta kontakt med Vintertjenester Bergen for et uforpliktende tilbud på snørydding, brøyting og salting i Bergen. Ring 48 414 414.",
 };

@@ -30,6 +30,18 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `Snørydding Bergen | ${siteConfig.name} av Plenklipperen`,
     description: siteConfig.description,
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Vintertjenester Bergen – Profesjonell snørydding og vintervedlikehold",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.jpg"],
   },
   robots: {
     index: true,

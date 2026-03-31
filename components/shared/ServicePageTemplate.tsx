@@ -1,8 +1,58 @@
 import { CheckCircle, Phone, ArrowRight, ChevronDown, ChevronUp } from "lucide-react";
 import Link from "next/link";
 import { siteConfig } from "@/lib/data/siteConfig";
-import { Service } from "@/lib/data/services";
+import { Service, services } from "@/lib/data/services";
 import CTAButton from "@/components/shared/CTAButton";
+
+function ServiceSchema({ service }: { service: Service }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${siteConfig.url}/tjenester/${service.slug}`,
+        name: service.title,
+        description: service.description,
+        provider: {
+          "@type": "LocalBusiness",
+          name: siteConfig.name,
+          telephone: siteConfig.phonePlain,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Nordre Vardhaugen 71",
+            addressLocality: "Sandsli",
+            postalCode: "5253",
+            addressCountry: "NO",
+          },
+        },
+        areaServed: {
+          "@type": "City",
+          name: "Bergen",
+          sameAs: "https://www.wikidata.org/wiki/Q26243",
+        },
+        url: `${siteConfig.url}/tjenester/${service.slug}`,
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+    ],
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
+  );
+}
 
 interface ServicePageTemplateProps {
   service: Service;
@@ -26,6 +76,7 @@ function FaqItem({ question, answer }: { question: string; answer: string }) {
 export default function ServicePageTemplate({ service }: ServicePageTemplateProps) {
   return (
     <>
+      <ServiceSchema service={service} />
       {/* Hero */}
       <section className="pt-24 pb-16 bg-[#F5F0E8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -156,6 +207,39 @@ export default function ServicePageTemplate({ service }: ServicePageTemplateProp
           </div>
         </div>
       </section>
+
+      {/* Related services */}
+      {(() => {
+        const related = services.filter((s) => s.slug !== service.slug);
+        return (
+          <section className="py-12 bg-[#EDEAE0]">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1C3A5F] mb-6">
+                Andre tjenester i Bergen
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {related.map((s) => (
+                  <Link
+                    key={s.slug}
+                    href={`/tjenester/${s.slug}`}
+                    className="group flex items-center justify-between p-4 bg-white border border-[#D4CFC6] hover:border-[#1C3A5F]/30 rounded-lg transition-all hover:shadow-sm"
+                  >
+                    <div>
+                      <p className="font-serif font-bold text-[#1A1A1A] text-sm group-hover:text-[#1C3A5F] transition-colors">
+                        {s.shortTitle}
+                      </p>
+                      <p className="text-[#6B6B6B] text-xs mt-0.5 line-clamp-1">
+                        {s.description}
+                      </p>
+                    </div>
+                    <ArrowRight className="h-4 w-4 text-[#1C3A5F] shrink-0 ml-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
     </>
   );
 }

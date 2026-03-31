@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { CheckCircle, MapPin, Phone, ArrowRight } from "lucide-react";
-import Link from "next/link";
 import { siteConfig } from "@/lib/data/siteConfig";
 import CTAButton from "@/components/shared/CTAButton";
 
 export const metadata: Metadata = {
-  title: "Om oss",
+  title: "Om Vintertjenester Bergen – Plenklipperen AS",
   description:
     "Vintertjenester Bergen er en del av Plenklipperen AS. Vi tilbyr profesjonell snørydding, brøyting og salting i Bergen og omegn.",
 };

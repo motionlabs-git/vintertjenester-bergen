@@ -40,18 +40,15 @@ export default function ServiceArea() {
           </div>
 
           {/* Map */}
-          <div className="relative rounded-xl overflow-hidden border border-[#D4CFC6] aspect-4/3">
+          <div className="rounded-xl overflow-hidden border border-[#D4CFC6]">
             <iframe
-              src={`https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=${encodeURIComponent(
-                siteConfig.address
-              )}&zoom=11`}
               width="100%"
-              height="100%"
-              style={{ border: 0 }}
+              height="400px"
+              src={`https://maps.google.com/maps?width=600&height=400&hl=no&q=${encodeURIComponent(siteConfig.address)}&z=14&output=embed`}
               allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
               title="Kart over tjenesteområde i Bergen"
+              style={{ border: 0, display: "block" }}
             />
           </div>
         </div>
